@@ -1,0 +1,7 @@
+tunnel: 0ffa70ca-b376-4bcb-9a5e-c0c615f69c51
+credentials-file: /home/marvin/.cloudflared/0ffa70ca-b376-4bcb-9a5e-c0c615f69c51.json
+
+ingress:
+  - hostname: dashboard.h-leadership.io
+    service: http://localhost:3000
+  - service: http_status:404
